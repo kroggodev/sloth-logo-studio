@@ -1,0 +1,19 @@
+{
+  "name": "sloth-logo-studio",
+  "version": "0.1.0",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build:wasm": "asc wasm-src/monochrome.ts -o docs/wasm/monochrome.wasm --optimize --runtime incremental --exportRuntime",
+    "test": "node --test tests/engine.test.mjs",
+    "serve": "python -m http.server 8080 --directory docs",
+    "fetch:inkvec": "node scripts/fetch-inkvec.mjs"
+  },
+  "type": "module",
+  "devDependencies": {
+    "assemblyscript": "0.28.9",
+    "pngjs": "7.0.0"
+  },
+  "private": true
+}

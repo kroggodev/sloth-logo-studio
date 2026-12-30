@@ -1,0 +1,1045 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "regression--fm-de-los-recuerdos",
+      "slug": "fm-de-los-recuerdos",
+      "name": "Los Recuerdos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@fm-de-los-recuerdos",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/2pnjdf6ma?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--musica-latina",
+      "slug": "musica-latina",
+      "name": "Viejitas Pero Bonitas",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@musica-latina",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/fbce5jv64?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-mexicana",
+      "slug": "radio-la-mexicana",
+      "name": "Radio La Mexicana",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-mexicana",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/7e56jf2cr?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-agricultura",
+      "slug": "radio-agricultura",
+      "name": "Radio Agricultura",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-agricultura",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/8wb5fqeru?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-tropikal-rancheras",
+      "slug": "radio-tropikal-rancheras",
+      "name": "Radio Tropikal Rancheras",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-tropikal-rancheras",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/snyhynkzq?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--la-retro-radio-cl",
+      "slug": "la-retro-radio-cl",
+      "name": "La Retro",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@la-retro-radio-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/kvrtjgdb6?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-recuerdos-cl",
+      "slug": "radio-recuerdos-cl",
+      "name": "Radio Recuerdos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-recuerdos-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/jx23jttz5?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-surena-carahue",
+      "slug": "radio-la-surena-carahue",
+      "name": "Radio La Sureña Carahue",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-surena-carahue",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/pubrh2372?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--generacion-80s-90s-neltume-chile-radio",
+      "slug": "generacion-80s-90s-neltume-chile-radio",
+      "name": "Generación 80s 90s Neltume Chile Radio",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@generacion-80s-90s-neltume-chile-radio",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/c553z4wah?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-los-80-y-90",
+      "slug": "radio-los-80-y-90",
+      "name": "Radio Los 80 y 90",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-los-80-y-90",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/dh6aswjfb?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-festival",
+      "slug": "radio-festival",
+      "name": "Radio Festival",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-festival",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/tbmkhns7n?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-el-conquistador",
+      "slug": "radio-el-conquistador",
+      "name": "El Conquistador",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-el-conquistador",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/5tcy38shw?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--decada-de-los-90s",
+      "slug": "decada-de-los-90s",
+      "name": "Década de los 90s",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@decada-de-los-90s",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/q76wpr2xx?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-armonia-cl",
+      "slug": "radio-armonia-cl",
+      "name": "Radio Armonia",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-armonia-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/wo94u3cq5?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-tecno",
+      "slug": "radio-tecno",
+      "name": "Radio Tecno",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-tecno",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/3oa6kbfvm?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-club-80-clasicos",
+      "slug": "radio-club-80-clasicos",
+      "name": "Club 80 Clasicos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-club-80-clasicos",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/um2x93cya?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-cumbia-online",
+      "slug": "radio-la-cumbia-online",
+      "name": "Radio La Cumbia",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-cumbia-online",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/6taxyq2dc?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-vitrola",
+      "slug": "radio-la-vitrola",
+      "name": "La Vitrola",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-vitrola",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/o39dkkden?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-universo-cl",
+      "slug": "radio-universo-cl",
+      "name": "Universo",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-universo-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/wvg3q83vn?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-sonar-fm",
+      "slug": "radio-sonar-fm",
+      "name": "Radio Sonar",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-sonar-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/o95rgqgfa?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--retroclasicos-radio",
+      "slug": "retroclasicos-radio",
+      "name": "Retroclásicos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@retroclasicos-radio",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/efxux9mf5?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-azucar",
+      "slug": "radio-azucar",
+      "name": "Radio Azúcar",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-azucar",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/vnqze7zdo?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-club-retro-hits",
+      "slug": "radio-club-retro-hits",
+      "name": "Radio Club Retro Hits",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-club-retro-hits",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/m4sgr85q9?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--recuerdos-retro",
+      "slug": "recuerdos-retro",
+      "name": "Recuerdos Retro",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@recuerdos-retro",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/nzsvoyqsy?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-carabineros-de-chile",
+      "slug": "radio-carabineros-de-chile",
+      "name": "Radio Carabineros",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-carabineros-de-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/nrgxx5xhn?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--la-radio-romanticos-latinos",
+      "slug": "la-radio-romanticos-latinos",
+      "name": "Revive los Recuerdos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@la-radio-romanticos-latinos",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/sbsobdz8t?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-voz-de-la-costa",
+      "slug": "radio-la-voz-de-la-costa",
+      "name": "La Voz de la Costa",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-voz-de-la-costa",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/cc8sfvadv?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-aun-estamos-vivos",
+      "slug": "radio-aun-estamos-vivos",
+      "name": "Aun Estamos Vivos",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-aun-estamos-vivos",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/o7j9c38rq?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-austral-cl",
+      "slug": "radio-austral-cl",
+      "name": "Radio Austral",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-austral-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/gpctyp6mm?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-la-clave",
+      "slug": "radio-la-clave",
+      "name": "La Clave",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-la-clave",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/jzpfbmp99?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-sur-valdivia",
+      "slug": "radio-sur-valdivia",
+      "name": "Radio Sur Valdivia",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-sur-valdivia",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/6hqympmeu?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--corporacion-fm-santiago",
+      "slug": "corporacion-fm-santiago",
+      "name": "Corporacion Santiago",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@corporacion-fm-santiago",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/99vj3v938?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-cumbia-chile",
+      "slug": "radio-cumbia-chile",
+      "name": "Radio Cumbia Chile",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-cumbia-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/esx2tumaz?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radiomix-cl",
+      "slug": "radiomix-cl",
+      "name": "RadioMiX",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radiomix-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/8rcmq6x4z?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-ignacio-serrano-540-am",
+      "slug": "radio-ignacio-serrano-540-am",
+      "name": "Radio Ignacio Serrano",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-ignacio-serrano-540-am",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/48z746xde?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--reggaeton-old-school-by-palmundo-fm",
+      "slug": "reggaeton-old-school-by-palmundo-fm",
+      "name": "Reggaeton Old School By PalMundo FM",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@reggaeton-old-school-by-palmundo-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/h28c2s6vp?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-fm-tiempo",
+      "slug": "radio-fm-tiempo",
+      "name": "Radio Tiempo",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-fm-tiempo",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/w74ounkdu?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--amor-tropikal-radio",
+      "slug": "amor-tropikal-radio",
+      "name": "Amor Tropikal",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@amor-tropikal-radio",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/zqdxuyesf?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-carinosa",
+      "slug": "radio-carinosa",
+      "name": "Radio Cariñosa",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-carinosa",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/sau72ccbz?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-fm-latina-chile",
+      "slug": "radio-fm-latina-chile",
+      "name": "FM Latina Chile",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-fm-latina-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/uvzmntyjm?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-colo-colo",
+      "slug": "radio-colo-colo",
+      "name": "Colo Colo",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-colo-colo",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/dbkhrmxk8?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--nostalgica-fm-cl",
+      "slug": "nostalgica-fm-cl",
+      "name": "Nostalgica",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@nostalgica-fm-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/bfexjj5cs?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--mi-radio-fm",
+      "slug": "mi-radio-fm",
+      "name": "Mi Radio",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@mi-radio-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/k46ak2mv5?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-edelweiss-cl",
+      "slug": "radio-edelweiss-cl",
+      "name": "Radio Edelweiss",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-edelweiss-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/5qwhcp6ks?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--senal-tropical-chile",
+      "slug": "senal-tropical-chile",
+      "name": "Señal Tropical",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@senal-tropical-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/zzxvs24qq?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-universidad-de-chile-102-5-fm",
+      "slug": "radio-universidad-de-chile-102-5-fm",
+      "name": "Radio Universidad de Chile",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-universidad-de-chile-102-5-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/3pc85kp3u?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-tropicalisima-chile",
+      "slug": "radio-tropicalisima-chile",
+      "name": "Radio Tropicalisima Chile",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-tropicalisima-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/o7tuyatb3?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--la-rockola",
+      "slug": "la-rockola",
+      "name": "La Rockola",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@la-rockola",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/ndkmsvogf?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--vln-radio-105-7-fm",
+      "slug": "vln-radio-105-7-fm",
+      "name": "VLN Radio",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@vln-radio-105-7-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/3bgtzyp58?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "regression--radio-paloma-cl",
+      "slug": "radio-paloma-cl",
+      "name": "Radio Paloma",
+      "group": "regression",
+      "page": "https://radios-chilenas.cl/@radio-paloma-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/ccw497wf6?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-centenario-quilpue",
+      "slug": "radio-centenario-quilpue",
+      "name": "Radio Centenario Quilpué",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-centenario-quilpue",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/jm7myrdhh?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--impacto80",
+      "slug": "impacto80",
+      "name": "Impacto 80",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@impacto80",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/7evz7w9aw?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--rock-en-espanol-chile",
+      "slug": "rock-en-espanol-chile",
+      "name": "Rock En Español Chile",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@rock-en-espanol-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/ofpvfjq48?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-discotheque-chile",
+      "slug": "radio-discotheque-chile",
+      "name": "Radio Discotheque Chile",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-discotheque-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/oh2a3bybv?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--la-metro-fm",
+      "slug": "la-metro-fm",
+      "name": "La Metro",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@la-metro-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/y5yqeqec7?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--rtl-radio-tropical-latina-curico",
+      "slug": "rtl-radio-tropical-latina-curico",
+      "name": "Tropical Latina Curicó",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@rtl-radio-tropical-latina-curico",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/opcyrde59?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio13c",
+      "slug": "radio13c",
+      "name": "Radio 13c",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio13c",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/kqu3te9za?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--tropical-stereo-castro",
+      "slug": "tropical-stereo-castro",
+      "name": "Tropical Stereo Castro",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@tropical-stereo-castro",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/tjdr5qnen?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--tele-13-radio",
+      "slug": "tele-13-radio",
+      "name": "Tele 13",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@tele-13-radio",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/adnfqjag8?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio80s",
+      "slug": "radio80s",
+      "name": "Radio 80s",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio80s",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/4vf3gp4ok?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-salsa-chile",
+      "slug": "radio-salsa-chile",
+      "name": "Salsa Chile",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-salsa-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/ws9dm4fxy?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-retro-chile",
+      "slug": "radio-retro-chile",
+      "name": "Retro Chile",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-retro-chile",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/9pbzuocqg?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--rescantando-clasicos",
+      "slug": "rescantando-clasicos",
+      "name": "Décadas",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@rescantando-clasicos",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/msv4duufe?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-supersol-osorno",
+      "slug": "radio-supersol-osorno",
+      "name": "Radio SuperSol Osorno",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-supersol-osorno",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/6gyheu57z?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-dulce-la-ligua",
+      "slug": "radio-dulce-la-ligua",
+      "name": "Radio Dulce La Ligua",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-dulce-la-ligua",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/daqngj3xa?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--ritoque-fm",
+      "slug": "ritoque-fm",
+      "name": "Ritoque",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@ritoque-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/v9uhfwbsy?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--femenina-fm",
+      "slug": "femenina-fm",
+      "name": "Femenina",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@femenina-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/9jt5tcowc?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-beethoven",
+      "slug": "radio-beethoven",
+      "name": "Radio Beethoven",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-beethoven",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/b6457ycjj?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--mirador-fm",
+      "slug": "mirador-fm",
+      "name": "Mirador",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@mirador-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/u97jpy6uw?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-duna",
+      "slug": "radio-duna",
+      "name": "Radio Duna",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-duna",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/jh3tsssnw?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-club-retro",
+      "slug": "radio-club-retro",
+      "name": "Club Retro",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-club-retro",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/39j5deyhf?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--desierto-fm",
+      "slug": "desierto-fm",
+      "name": "Desierto",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@desierto-fm",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/hrxhoprwb?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--mytuner-90s",
+      "slug": "mytuner-90s",
+      "name": "MyTuner 90s",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@mytuner-90s",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/dpzybvfft?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--mega-bailables",
+      "slug": "mega-bailables",
+      "name": "Mega Bailables",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@mega-bailables",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/ffdcv3uws?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--play-fm-cl",
+      "slug": "play-fm-cl",
+      "name": "Play",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@play-fm-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/h7dr4szsd?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--fm-okey-la-serena",
+      "slug": "fm-okey-la-serena",
+      "name": "FM Okey La Serena",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@fm-okey-la-serena",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/9tmfunu7b?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--fm-plus-cl",
+      "slug": "fm-plus-cl",
+      "name": "FM Plus",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@fm-plus-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/3off8sg8s?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--cassette-radio-cl",
+      "slug": "cassette-radio-cl",
+      "name": "Radio Cassette",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@cassette-radio-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/fn8b7fk3f?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--radio-infinita-cl",
+      "slug": "radio-infinita-cl",
+      "name": "Radio Infinita",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@radio-infinita-cl",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/eo3zyz8ka?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    },
+    {
+      "id": "holdout--sabor-a-cumbia",
+      "slug": "sabor-a-cumbia",
+      "name": "Sabor a Cumbia",
+      "group": "holdout",
+      "page": "https://radios-chilenas.cl/@sabor-a-cumbia",
+      "sources": [
+        {
+          "url": "https://api.radios-chilenas.cl/img/webp/512/p57y8ku36?v=1",
+          "origin": "Ficha del directorio"
+        }
+      ]
+    }
+  ]
+}

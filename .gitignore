@@ -1,0 +1,6 @@
+node_modules/
+docs/wasm/*_bg.wasm
+*.zip
+*.png
+*workspace*.json
+*benchmark-private*.json
