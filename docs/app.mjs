@@ -14,6 +14,7 @@ function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(
 function notice(s){$('workNotice').textContent=s;$('workNotice').hidden=!s}
 function status(s){return s.approved?'aprobado':s.error?'error':s.result?'revision':'pendiente'}
 function source(s){return s.sources.find(x=>x.id===s.sourceId)}
+function needsProcess(s){return !!source(s)&&!s.approved&&(!s.result||!s.result.svg||s.result.diag?.method?.startsWith('Python v4'))}
 function slug(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,100)||'radio'}
 function http(v){try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}}
 function normalizeSettings(s){return {mode:['auto','topologia','claro','oscuro','silueta'].includes(s?.mode)?s.mode:'auto',threshold:Math.max(1,Math.min(99,Number(s?.threshold)||50)),margin:Math.max(0,Math.min(25,Number(s?.margin??8)||0)),invert:!!s?.invert}}
@@ -23,7 +24,7 @@ function render(){
  $('total').textContent=all.length;$('pending').textContent=all.filter(s=>!s.result&&!s.approved).length;$('review').textContent=all.filter(s=>s.result&&!s.approved).length;$('approved').textContent=all.filter(s=>s.approved).length;$('exportN').textContent=$('approved').textContent;
  for(const id of ['import','find','add','batch','backup','demo'])$(id).disabled=!!operation;
  $('export').disabled=!!operation||!all.some(s=>s.approved&&s.result?.svg);
- $('batch').disabled=!!operation||!all.some(s=>source(s)&&!s.result);
+ $('batch').disabled=!!operation||!all.some(needsProcess);
  const visible=all.filter(s=>(!query||s.name.toLowerCase().includes(query))&&(!group||s.group===group)&&(!filter||status(s)===filter));
  grid.replaceChildren(...visible.map(card));$('empty').hidden=!!visible.length;
  const used=new Set(all.flatMap(s=>[...s.sources.map(c=>c.blob),s.result?.png].filter(Boolean)));for(const [blob,url] of urls)if(!used.has(blob)){URL.revokeObjectURL(url);urls.delete(blob)}
@@ -73,7 +74,7 @@ async function process(s){
 }
 function download(blob,name){const a=el('a');const u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
 async function withOperation(name,fn){if(operation||running.size)return;operation=name;render();try{await fn()}catch(e){toast(e.message)}finally{operation='';render();if(storageOK)notice('')}}
-$('batch').onclick=()=>withOperation('batch',async()=>{const list=[...state.values()].filter(s=>source(s)&&!s.result);let ok=0;for(let i=0;i<list.length;i++){notice('Procesando '+(i+1)+' de '+list.length+' · '+list[i].name);if(await process(list[i]))ok++}toast(ok+' de '+list.length+' resultados PNG + SVG listos para revisar.')});
+$('batch').onclick=()=>withOperation('batch',async()=>{const list=[...state.values()].filter(needsProcess);let ok=0;for(let i=0;i<list.length;i++){notice('Procesando '+(i+1)+' de '+list.length+' · '+list[i].name);if(await process(list[i]))ok++}toast(ok+' de '+list.length+' resultados PNG + SVG listos para revisar.')});
 $('find').onclick=()=>withOperation('find',async()=>{const list=[...state.values()].filter(s=>!source(s)&&s.links.length);let ok=0,i=0;const workers=Array.from({length:Math.min(4,list.length)},async()=>{while(i<list.length){const s=list[i++];notice('Buscando originales '+i+' de '+list.length);for(const l of s.links){try{await attach(s,await downloadOriginal(l.url),l.origin,l.url);ok++;break}catch{}}}});await Promise.all(workers);toast(ok+' originales descargados de '+list.length+'. Si falla una fuente, importa o arrastra el archivo.')});
 $('add').onclick=()=>{$('radioName').value='';$('addDialog').showModal();$('radioName').focus()};document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
 $('addForm').onsubmit=async e=>{e.preventDefault();const name=$('radioName').value.trim();if(!name)return;const s=emptyRecord({id:'manual-'+crypto.randomUUID(),name,group:'manual'});await save(s);$('addDialog').close();$('search').value=name;$('group').value='manual';$('filter').value='';render()};
